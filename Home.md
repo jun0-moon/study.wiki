@@ -12,8 +12,6 @@
 * 용어2
   * 용어2-1
 # 문서 링크
-[TEST](https://github.com/jun0-moon/study)
-
-[미생성문서1](https://github.com/jun0-moon/study/wiki/미생성)
-
+[TEST](https://github.com/jun0-moon/study)  
+[미생성문서1](https://github.com/jun0-moon/study/wiki/미생성)  
 [[미생성문서2]]
